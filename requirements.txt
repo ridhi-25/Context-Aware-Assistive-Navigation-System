@@ -1,0 +1,20 @@
+# Core Numerical & Scientific Computing
+numpy>=2.1.0
+scipy>=1.16.0
+
+# Computer Vision & Deep Learning Perception
+opencv-python>=4.11.0.86
+torch>=2.11.0
+torchvision>=0.26.0
+ultralytics>=8.4.193
+
+# Visualization & Plotting
+matplotlib>=3.10.3
+
+# Web Application & Audio Synthesis
+streamlit>=1.64.0
+pyttsx3>=2.99
+pygame>=2.6.1
+
+# Testing & Verification
+pytest>=8.2.0

@@ -1,0 +1,9 @@
+{
+  "experiment": "abl_no_ttc",
+  "label": "Without TTC",
+  "description": "Component ablation: TTC term removed from risk calculation and TTC critical trigger disabled. Distance-based proximity, lateral path weighting, and Kalman distance smoothing are preserved.",
+  "overrides": {
+    "risk_mode": "no_ttc"
+  },
+  "base_configuration": "assist_core.Config defaults (fx,fy,cx,cy per seq calib; width=1242, height=375, dt=0.1)"
+}

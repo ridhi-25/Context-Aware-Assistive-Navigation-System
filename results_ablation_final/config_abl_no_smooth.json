@@ -1,0 +1,9 @@
+{
+  "experiment": "abl_no_smooth",
+  "label": "Without Smoothing",
+  "description": "Combined ablation: Temporal Kalman distance filter disabled. Uses unsmoothed raw single-frame distance cues (height/width). Velocity is zero and TTC estimation is inherently unavailable.",
+  "overrides": {
+    "smooth": false
+  },
+  "base_configuration": "assist_core.Config defaults (fx,fy,cx,cy per seq calib; width=1242, height=375, dt=0.1)"
+}

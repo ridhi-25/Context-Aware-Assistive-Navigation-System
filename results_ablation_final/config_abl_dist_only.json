@@ -1,0 +1,9 @@
+{
+  "experiment": "abl_dist_only",
+  "label": "Distance-Only",
+  "description": "Combined ablation: TTC term removed AND lateral path weighting disabled (path=1.0 everywhere). Relies strictly on 1D distance proximity across the full camera field-of-view.",
+  "overrides": {
+    "risk_mode": "distance_only"
+  },
+  "base_configuration": "assist_core.Config defaults (fx,fy,cx,cy per seq calib; width=1242, height=375, dt=0.1)"
+}

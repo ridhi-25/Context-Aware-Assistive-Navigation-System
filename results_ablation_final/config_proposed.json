@@ -1,0 +1,7 @@
+{
+  "experiment": "proposed",
+  "label": "Full Proposed System",
+  "description": "Reference configuration with all components enabled (Kalman smoothing, velocity/TTC estimation, lateral path weighting, risk-ranked top-2 candidate selection, and cooldown gates).",
+  "overrides": {},
+  "base_configuration": "assist_core.Config defaults (fx,fy,cx,cy per seq calib; width=1242, height=375, dt=0.1)"
+}

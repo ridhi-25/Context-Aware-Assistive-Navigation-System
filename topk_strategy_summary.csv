@@ -1,0 +1,9 @@
+strategy,definition,events,warned,recall,timely,timely_recall,close_events,close_timely,close_timely_recall,median_lead_s,total_mentions,alerts_per_min,false,false_per_min,words_per_min,additional_alerts_vs_k2,additional_false_vs_k2
+top_k=2,A8,12,10,0.833,10,0.833,0,0,,2.0,39,22.096,16,9.065,114.4,0,0
+top_k=2,B,2,1,0.5,1,0.5,0,0,,0.7,39,22.096,30,16.997,114.4,0,0
+top_k=3,A8,12,10,0.833,10,0.833,0,0,,2.0,39,22.096,16,9.065,114.4,0,0
+top_k=3,B,2,1,0.5,1,0.5,0,0,,0.7,39,22.096,30,16.997,114.4,0,0
+top_k=5,A8,12,10,0.833,10,0.833,0,0,,2.0,39,22.096,16,9.065,114.4,0,0
+top_k=5,B,2,1,0.5,1,0.5,0,0,,0.7,39,22.096,30,16.997,114.4,0,0
+no_top_k,A8,12,10,0.833,10,0.833,0,0,,2.0,39,22.096,16,9.065,114.4,0,0
+no_top_k,B,2,1,0.5,1,0.5,0,0,,0.7,39,22.096,30,16.997,114.4,0,0

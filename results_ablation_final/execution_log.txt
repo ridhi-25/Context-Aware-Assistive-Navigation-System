@@ -1,0 +1,74 @@
+================================================================================
+ABLATION STUDY EXECUTION & VALIDATION
+Time: 2026-11-23 02:23:34
+Output Directory: C:\urop_project\results_ablation_final
+================================================================================
+
+Step 1: Checking detection caches for all 10 held-out test sequences...
+  [OK] Sequence 0001: cache found (436,748 bytes)
+  [OK] Sequence 0003: cache found (50,987 bytes)
+  [OK] Sequence 0005: cache found (169,956 bytes)
+  [OK] Sequence 0007: cache found (367,030 bytes)
+  [OK] Sequence 0009: cache found (465,737 bytes)
+  [OK] Sequence 0011: cache found (379,773 bytes)
+  [OK] Sequence 0013: cache found (246,632 bytes)
+  [OK] Sequence 0015: cache found (194,934 bytes)
+  [OK] Sequence 0017: cache found (133,111 bytes)
+  [OK] Sequence 0019: cache found (1,073,490 bytes)
+All 10 test sequence caches verified present.
+
+Step 2: Loading KITTI tracking test sequences & calibration...
+Loaded 10 sequences: 4784 frames (7.97 minutes total).
+
+Loading precomputed cached detections...
+Detections loaded successfully.
+
+Extracting GT hazard events per sequence...
+  Definition A8  : 20 total GT hazard events across 10 sequences
+  Definition A6  : 10 total GT hazard events across 10 sequences
+  Definition A10 : 28 total GT hazard events across 10 sequences
+  Definition B   : 9 total GT hazard events across 10 sequences
+
+Step 3: Validating reference pipeline against frozen results_alerts_test_final.csv...
+  [VALIDATION PASSED] Sequence-local evaluation matches frozen results_alerts_test_final.csv exactly!
+
+Step 4: Executing all 4 ablation experiments...
+
+--- Running Experiment: Full Proposed System (proposed) ---
+  Def A8 : Recall=0.850 | Timely=0.850 | Lead=2.00s | Alerts/min=10.66 | False/min=5.77
+  Def A6 : Recall=1.000 | Timely=1.000 | Lead=1.90s | Alerts/min=10.66 | False/min=7.15
+  Def A10: Recall=0.643 | Timely=0.643 | Lead=2.05s | Alerts/min=10.66 | False/min=5.52
+  Def B  : Recall=0.556 | Timely=0.556 | Lead=0.50s | Alerts/min=10.66 | False/min=8.40
+Completed proposed in 4.14s
+
+--- Running Experiment: Without TTC (abl_no_ttc) ---
+  Def A8 : Recall=0.750 | Timely=0.750 | Lead=2.00s | Alerts/min=6.65 | False/min=3.76
+  Def A6 : Recall=1.000 | Timely=1.000 | Lead=1.90s | Alerts/min=6.65 | False/min=4.39
+  Def A10: Recall=0.607 | Timely=0.607 | Lead=2.00s | Alerts/min=6.65 | False/min=3.51
+  Def B  : Recall=0.111 | Timely=0.111 | Lead=0.10s | Alerts/min=6.65 | False/min=5.89
+Completed abl_no_ttc in 5.18s
+
+--- Running Experiment: Distance-Only (abl_dist_only) ---
+  Def A8 : Recall=0.550 | Timely=0.550 | Lead=2.80s | Alerts/min=38.63 | False/min=31.23
+  Def A6 : Recall=0.900 | Timely=0.900 | Lead=2.20s | Alerts/min=38.63 | False/min=31.48
+  Def A10: Recall=0.464 | Timely=0.464 | Lead=2.40s | Alerts/min=38.63 | False/min=30.98
+  Def B  : Recall=0.111 | Timely=0.111 | Lead=0.10s | Alerts/min=38.63 | False/min=33.11
+Completed abl_dist_only in 3.54s
+
+--- Running Experiment: Without Smoothing (abl_no_smooth) ---
+  Def A8 : Recall=0.650 | Timely=0.650 | Lead=2.10s | Alerts/min=6.90 | False/min=4.14
+  Def A6 : Recall=1.000 | Timely=1.000 | Lead=1.90s | Alerts/min=6.90 | False/min=4.64
+  Def A10: Recall=0.607 | Timely=0.607 | Lead=1.90s | Alerts/min=6.90 | False/min=3.64
+  Def B  : Recall=0.111 | Timely=0.111 | Lead=0.30s | Alerts/min=6.90 | False/min=6.27
+Completed abl_no_smooth in 4.21s
+
+Step 5: Writing CSV outputs...
+  Wrote C:\urop_project\results_ablation_final\ablation_combined.csv (16 rows)
+  Wrote C:\urop_project\results_ablation_final\ablation_per_sequence.csv (160 rows)
+  Wrote C:\urop_project\results_ablation_final\ablation_per_event.csv (268 rows)
+  Wrote C:\urop_project\results_ablation_final\ablation_confidence_intervals.csv (192 rows)
+
+Step 6: Generating publication-quality charts...
+  Saved C:\urop_project\results_ablation_final\ablation_recall.png
+  Saved C:\urop_project\results_ablation_final\ablation_false_alerts.png
+  Saved C:\urop_project\results_ablation_final\ablation_alert_load.png

@@ -1,0 +1,89 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Model weights (Large binary files - YOLOv8s downloaded automatically via Ultralytics)
+*.pt
+*.onnx
+*.bin
+*.pth
+
+# Datasets and raw video sequences
+datasets/
+data/
+data_tracking_*/
+*.zip
+*.tar.gz
+
+# Audio outputs and temporary sound files
+*.wav
+*.mp3
+
+# Scratch and temporary investigation scripts
+scratch_*.py
+kernel.errors.txt
+*.bak
+
+# Historical pre-refactor backup files
+*_before_*.py
+*backup*
+
+# Exploratory / intermediate tuning scripts and outputs
+bench_*.py
+inspect_*.py
+compare_*.py
+validate_*.py
+analyse_*.py
+measure_*.py
+list_*.py
+check.py
+test_run.py
+diagnose_cue_ttc.py
+diagnose_nearfield_velocity.py
+diagnose_test_cue_ttc.py
+diagnose_ttc_recovery.py
+diagnose_missed_events.py
+test_ttc_recovery.py
+
+# Intermediate tuning / exploratory result directories
+results_alerts_test_v2/
+results_final_test/
+results_rank_test_corrected/
+results_rank_tune/
+results_sensitivity_tune/
+results_sweep_tune/
+results_width_tune/
+
+# Intermediate exploratory CSV / TXT dumps
+cue_results*.csv
+det_*.csv
+det_*.txt
+latency_*.csv
+proposed_latency_comparison.csv
+results_calibration_*.csv
+results_actual_pipeline_calibration.csv
+results_alerts_multi.csv
+results_alerts_tune_*.csv
+seq0006_detector_check.csv
+detector_results.csv
+results_cues_calibration_test.csv
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
